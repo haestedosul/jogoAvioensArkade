@@ -4,7 +4,7 @@ using UnityEngine.SceneManagement;
 public class ComportamentoAvieeiro : MonoBehaviour
 {
     public int numeroPlayer = 1;
-    public int vida = 60;
+    public int vida = 1;
     public static float pontosP1 = 0;
     public static float pontosP2 = 0;
     public AudioSource aldio;
@@ -12,14 +12,15 @@ public class ComportamentoAvieeiro : MonoBehaviour
 
     void Start()
     {
-        
+        pontosP1 = 0;
+        pontosP2 = 0;
     }
 
     void Update()
     {
         if (vida <= 0)
         {
-            SceneManager.LoadScene("gamoOver");
+            SceneManager.LoadScene("GameOver");
         }
     }
 
@@ -29,6 +30,7 @@ public class ComportamentoAvieeiro : MonoBehaviour
         {
             vida--;
             aldio.PlayOneShot(kbom);
+            Debug.Log("CAPETA" + vida);
         }
     }
 }

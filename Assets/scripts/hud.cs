@@ -3,6 +3,7 @@ using TMPro;
 
 public class hud : MonoBehaviour
 {
+
     public TMP_Text textoP1;
     public TMP_Text textoP2;
 
