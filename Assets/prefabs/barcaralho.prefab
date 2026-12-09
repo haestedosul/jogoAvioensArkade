@@ -112,7 +112,7 @@ MonoBehaviour:
   vida: 2
   animator: {fileID: 2909795312157823060}
   aldio: {fileID: -3034152030592807463}
-  kbom: {fileID: 0}
+  kbom: {fileID: 8300000, guid: aca4f97004d3549468b2ac581b3fef5d, type: 3}
   explosaoprefaps: {fileID: 7028847841797355269, guid: 7dcd7d69e5588614fb4d989530b56551, type: 3}
   explosionLifetime: 1.5
 --- !u!50 &8600874133468940167
@@ -291,7 +291,7 @@ PolygonCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0

@@ -7,7 +7,6 @@ public class barcoComportamento : MonoBehaviour
     public float vida = 2;
     public Animator animator;
     public AudioSource aldio;
-    public AudioClip kbom;
     public GameObject explosaoprefaps;
     public float explosionLifetime = 1.5f;
     private int ultimoAtirador = 0;
@@ -52,7 +51,6 @@ public class barcoComportamento : MonoBehaviour
             bala scriptBala = other.GetComponent<bala>();
             ultimoAtirador = scriptBala.donoDaBala;
             vida--;
-            aldio.PlayOneShot(kbom);
     
             Destroy(other.gameObject);
         }
