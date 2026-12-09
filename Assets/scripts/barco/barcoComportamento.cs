@@ -1,3 +1,4 @@
+using System.Runtime.InteropServices.WindowsRuntime;
 using UnityEngine;
 
 public class barcoComportamento : MonoBehaviour
@@ -7,7 +8,8 @@ public class barcoComportamento : MonoBehaviour
     public Animator animator;
     public AudioSource aldio;
     public AudioClip kbom;
-
+    public GameObject explosaoprefaps;
+    public float explosionLifetime = 1.5f;
     private int ultimoAtirador = 0;
 
     void Update()
@@ -26,8 +28,17 @@ public class barcoComportamento : MonoBehaviour
                 ComportamentoAvieeiro.pontosP2 += 1;
             }
             // animator.Play("NomeDaAnimacao");
+            explode();
             Destroy(gameObject);
         }
+    }
+
+    public void explode()
+    {
+        if (explosaoprefaps == null) return;
+
+        GameObject explosion = Instantiate(explosaoprefaps, transform.position, Quaternion.identity);
+        Destroy(explosion, explosionLifetime);
     }
 
     public void OnTriggerEnter2D(Collider2D other)

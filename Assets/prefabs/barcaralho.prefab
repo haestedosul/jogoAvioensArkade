@@ -11,12 +11,12 @@ GameObject:
   - component: {fileID: 973747126603149731}
   - component: {fileID: 9134179732913326760}
   - component: {fileID: -8272591502934141002}
-  - component: {fileID: -2970811567307940305}
   - component: {fileID: 8600874133468940167}
   - component: {fileID: 2909795312157823060}
   - component: {fileID: -3034152030592807463}
+  - component: {fileID: -8436853192708644742}
   m_Layer: 0
-  m_Name: Triangle
+  m_Name: barcaralho
   m_TagString: obstaculo
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -32,7 +32,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.25, y: 0.25, z: 0.5}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -86,7 +86,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 75f5f34dc1b5347e0b8351032682f224, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 53314b3f66952ee4c8c0e305d10e815b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -113,56 +113,8 @@ MonoBehaviour:
   animator: {fileID: 2909795312157823060}
   aldio: {fileID: -3034152030592807463}
   kbom: {fileID: 0}
---- !u!60 &-2970811567307940305
-PolygonCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8950782351003003219}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 1
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.28866667}
-    oldSize: {x: 1, y: 1}
-    newSize: {x: 1, y: 1}
-    adaptiveTilingThreshold: 0.5
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Points:
-    m_Paths:
-    - - {x: 0, y: 0.5773587}
-      - {x: -0.5, y: -0.28866667}
-      - {x: 0.5, y: -0.28866667}
-  m_UseDelaunayMesh: 1
+  explosaoprefaps: {fileID: 7028847841797355269, guid: 7dcd7d69e5588614fb4d989530b56551, type: 3}
+  explosionLifetime: 1.5
 --- !u!50 &8600874133468940167
 Rigidbody2D:
   serializedVersion: 5
@@ -309,3 +261,211 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!60 &-8436853192708644742
+PolygonCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8950782351003003219}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 10.24, y: 10.24}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Points:
+    m_Paths:
+    - - {x: 0.66999996, y: -4.62}
+      - {x: 0.75, y: -4.63}
+      - {x: 0.78, y: -4.58}
+      - {x: 0.78, y: -4.39}
+      - {x: 0.79999995, y: -4.11}
+      - {x: 0.83, y: -3.79}
+      - {x: 0.85999995, y: -3.27}
+      - {x: 0.85999995, y: -3.1499999}
+      - {x: 0.78, y: -3.1299999}
+      - {x: 0.78, y: -2.6799998}
+      - {x: 0.78999996, y: -2.6699998}
+      - {x: 0.78999996, y: 0.5}
+      - {x: 0.78, y: 1}
+      - {x: 0.77, y: 1.37}
+      - {x: 0.76, y: 1.66}
+      - {x: 0.74, y: 2.02}
+      - {x: 0.7, y: 2.49}
+      - {x: 0.68, y: 2.74}
+      - {x: 0.65999997, y: 2.87}
+      - {x: 0.56, y: 3.3899999}
+      - {x: 0.48, y: 3.6899998}
+      - {x: 0.35999998, y: 4.0299997}
+      - {x: 0.17999999, y: 4.4}
+      - {x: 0.049999997, y: 4.56}
+      - {x: 0.03, y: 4.73}
+      - {x: 0.01, y: 4.75}
+      - {x: -0.01, y: 4.75}
+      - {x: -0.04, y: 4.72}
+      - {x: -0.03, y: 4.56}
+      - {x: -0.13, y: 4.48}
+      - {x: -0.21, y: 4.35}
+      - {x: -0.34, y: 4.0499997}
+      - {x: -0.42999998, y: 3.85}
+      - {x: -0.53999996, y: 3.48}
+      - {x: -0.61, y: 3.11}
+      - {x: -0.63, y: 2.99}
+      - {x: -0.68, y: 2.6699998}
+      - {x: -0.71999997, y: 2.3}
+      - {x: -0.74, y: 2.04}
+      - {x: -0.76, y: 1.6999999}
+      - {x: -0.77, y: 1.43}
+      - {x: -0.78, y: 1.05}
+      - {x: -0.78999996, y: 0.62}
+      - {x: -0.78999996, y: -2.6399999}
+      - {x: -0.78, y: -3.09}
+      - {x: -0.85999995, y: -3.1599998}
+      - {x: -0.85999995, y: -3.35}
+      - {x: -0.84, y: -3.52}
+      - {x: -0.81, y: -3.97}
+      - {x: -0.79999995, y: -4.1}
+      - {x: -0.78, y: -4.41}
+      - {x: -0.77, y: -4.61}
+      - {x: -0.64, y: -4.66}
+      - {x: -0.64, y: -4.72}
+      - {x: -0.62, y: -4.74}
+      - {x: 0.62, y: -4.74}
+      - {x: 0.64, y: -4.72}
+    - - {x: -0.58, y: -4.66}
+      - {x: -0.47, y: -4.66}
+      - {x: -0.45999998, y: -4.68}
+      - {x: -0.58, y: -4.68}
+    - - {x: -0.37, y: -4.66}
+      - {x: -0.26, y: -4.66}
+      - {x: -0.26, y: -4.68}
+      - {x: -0.37, y: -4.68}
+    - - {x: -0.16, y: -4.66}
+      - {x: -0.049999997, y: -4.66}
+      - {x: -0.049999997, y: -4.68}
+      - {x: -0.16, y: -4.68}
+    - - {x: 0.049999997, y: -4.66}
+      - {x: 0.16, y: -4.66}
+      - {x: 0.16, y: -4.68}
+      - {x: 0.049999997, y: -4.68}
+    - - {x: 0.26, y: -4.66}
+      - {x: 0.35999998, y: -4.66}
+      - {x: 0.35999998, y: -4.68}
+      - {x: 0.26, y: -4.68}
+    - - {x: 0.45999998, y: -4.66}
+      - {x: 0.58, y: -4.66}
+      - {x: 0.58, y: -4.68}
+      - {x: 0.45999998, y: -4.68}
+    - - {x: -0.7, y: -4.5099998}
+      - {x: -0.71, y: -4.44}
+      - {x: -0.69, y: -4.44}
+      - {x: -0.69, y: -4.5299997}
+      - {x: -0.68, y: -4.56}
+      - {x: -0.7, y: -4.56}
+    - - {x: 0.68, y: -4.52}
+      - {x: 0.69, y: -4.5099998}
+      - {x: 0.69, y: -4.44}
+      - {x: 0.71, y: -4.45}
+      - {x: 0.71, y: -4.56}
+      - {x: 0.7, y: -4.5499997}
+      - {x: 0.68, y: -4.56}
+    - - {x: -0.71999997, y: -4.24}
+      - {x: -0.71, y: -4.24}
+      - {x: -0.7, y: -4.25}
+      - {x: -0.7, y: -4.3399997}
+      - {x: -0.71999997, y: -4.35}
+    - - {x: 0.7, y: -4.24}
+      - {x: 0.71999997, y: -4.24}
+      - {x: 0.71999997, y: -4.35}
+      - {x: 0.7, y: -4.35}
+    - - {x: -0.74, y: -4.0299997}
+      - {x: -0.71999997, y: -4.0299997}
+      - {x: -0.71, y: -4.14}
+      - {x: -0.72999996, y: -4.14}
+    - - {x: 0.71999997, y: -4.02}
+      - {x: 0.74, y: -4.0299997}
+      - {x: 0.74, y: -4.0499997}
+      - {x: 0.72999996, y: -4.06}
+      - {x: 0.72999996, y: -4.14}
+      - {x: 0.71, y: -4.14}
+    - - {x: -0.75, y: -3.83}
+      - {x: -0.72999996, y: -3.82}
+      - {x: -0.72999996, y: -3.9299998}
+      - {x: -0.71999997, y: -3.9399998}
+      - {x: -0.75, y: -3.9299998}
+    - - {x: 0.72999996, y: -3.82}
+      - {x: 0.75, y: -3.82}
+      - {x: 0.75, y: -3.8999999}
+      - {x: 0.74, y: -3.9099998}
+      - {x: 0.74, y: -3.9299998}
+      - {x: 0.71999997, y: -3.9399998}
+      - {x: 0.72999996, y: -3.9299998}
+    - - {x: -0.76, y: -3.62}
+      - {x: -0.77, y: -3.61}
+      - {x: -0.75, y: -3.62}
+      - {x: -0.75, y: -3.6399999}
+      - {x: -0.74, y: -3.6499999}
+      - {x: -0.74, y: -3.73}
+      - {x: -0.76, y: -3.73}
+    - - {x: 0.74, y: -3.6499999}
+      - {x: 0.75, y: -3.6399999}
+      - {x: 0.75, y: -3.62}
+      - {x: 0.76, y: -3.62}
+      - {x: 0.76, y: -3.73}
+      - {x: 0.74, y: -3.73}
+    - - {x: -0.78, y: -3.4099998}
+      - {x: -0.76, y: -3.4099998}
+      - {x: -0.76, y: -3.49}
+      - {x: -0.75, y: -3.52}
+      - {x: -0.77, y: -3.52}
+    - - {x: 0.76, y: -3.5}
+      - {x: 0.76, y: -3.4099998}
+      - {x: 0.78, y: -3.4199998}
+      - {x: 0.78, y: -3.4299998}
+      - {x: 0.77, y: -3.4399998}
+      - {x: 0.77, y: -3.52}
+      - {x: 0.75, y: -3.52}
+    - - {x: -0.78999996, y: -3.21}
+      - {x: -0.77, y: -3.1999998}
+      - {x: -0.77, y: -3.3}
+      - {x: -0.76, y: -3.32}
+      - {x: -0.78999996, y: -3.32}
+    - - {x: 0.77, y: -3.1999998}
+      - {x: 0.78999996, y: -3.1999998}
+      - {x: 0.78999996, y: -3.3}
+      - {x: 0.78, y: -3.31}
+      - {x: 0.78, y: -3.32}
+      - {x: 0.77, y: -3.32}
+  m_UseDelaunayMesh: 1
