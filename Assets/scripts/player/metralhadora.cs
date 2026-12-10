@@ -21,13 +21,14 @@ public class metralhadora : MonoBehaviour
     public float resfriamentoPorSegundo = 25f;
     public float tempoCooldown = 2.5f;
 
+    [Header("Prefabs por Metodo (0..7)")]
+    public GameObject[] bombas;
+
     private float calorAtual = 0f;
     private float proximoTiro = 0f;
     private float proximoMissel = 0f;
     private bool superaquecida = false;
     private int numeroPlayer = 1;
-
-    public GameObject[] bombas;
 
     void Start()
     {
@@ -65,14 +66,7 @@ public class metralhadora : MonoBehaviour
         if (superaquecida || Time.time < proximoTiro) return;
 
         proximoTiro = Time.time + intervaloTiro;
-        GameObject novaBala = Instantiate(bala, Bico.position, Bico.rotation);
-
-        bala scriptBala = novaBala.GetComponent<bala>();
-        if (scriptBala != null)
-        {
-            scriptBala.donoDaBala = numeroPlayer;
-            scriptBala.qualArma = 1;
-        }
+        SpawnarDoArray(0, 1); // bombas[0]
 
         calorAtual += calorPorTiro;
         if (calorAtual >= calorMaximo)
@@ -94,130 +88,22 @@ public class metralhadora : MonoBehaviour
         if (Time.time < proximoMissel) return;
 
         proximoMissel = Time.time + cooldownMissel;
-
-        GameObject alvoSpawn = prefabMissel != null ? prefabMissel : bala;
-        GameObject novoMissel = Instantiate(alvoSpawn, Bico.position, Bico.rotation);
-
-        bala scriptBala = novoMissel.GetComponent<bala>();
-        if (scriptBala != null)
-        {
-            scriptBala.donoDaBala = numeroPlayer;
-            scriptBala.qualArma = 2;
-        }
+        SpawnarDoArray(1, 2); // bombas[1]
     }
-    public void Primary()
+
+    public void Primary() { DispararMetodoArray(2, 3); } // bombas[2]
+    public void Secondary() { DispararMetodoArray(3, 4); } // bombas[3]
+    public void L1() { DispararMetodoArray(4, 5); } // bombas[4]
+    public void R1() { DispararMetodoArray(5, 6); } // bombas[5]
+    public void L2() { DispararMetodoArray(6, 7); } // bombas[6]
+    public void R2() { DispararMetodoArray(7, 8); } // bombas[7]
+
+    private void DispararMetodoArray(int indice, int tipoArma)
     {
         if (superaquecida || Time.time < proximoTiro) return;
 
         proximoTiro = Time.time + intervaloTiro;
-        GameObject novaBala = Instantiate(bala, Bico.position, Bico.rotation);
-
-        bala scriptBala = novaBala.GetComponent<bala>();
-        if (scriptBala != null)
-        {
-            scriptBala.donoDaBala = numeroPlayer;
-            scriptBala.qualArma = 1;
-        }
-
-        calorAtual += calorPorTiro;
-        if (calorAtual >= calorMaximo)
-        {
-            StartCoroutine(Cooldown());
-        }
-    }
-    public void Secondary()
-    {
-        if (superaquecida || Time.time < proximoTiro) return;
-
-        proximoTiro = Time.time + intervaloTiro;
-        GameObject novaBala = Instantiate(bala, Bico.position, Bico.rotation);
-
-        bala scriptBala = novaBala.GetComponent<bala>();
-        if (scriptBala != null)
-        {
-            scriptBala.donoDaBala = numeroPlayer;
-            scriptBala.qualArma = 1;
-        }
-
-        calorAtual += calorPorTiro;
-        if (calorAtual >= calorMaximo)
-        {
-            StartCoroutine(Cooldown());
-        }
-    }
-    public void L1()
-    {
-        if (superaquecida || Time.time < proximoTiro) return;
-
-        proximoTiro = Time.time + intervaloTiro;
-        GameObject novaBala = Instantiate(bala, Bico.position, Bico.rotation);
-
-        bala scriptBala = novaBala.GetComponent<bala>();
-        if (scriptBala != null)
-        {
-            scriptBala.donoDaBala = numeroPlayer;
-            scriptBala.qualArma = 1;
-        }
-
-        calorAtual += calorPorTiro;
-        if (calorAtual >= calorMaximo)
-        {
-            StartCoroutine(Cooldown());
-        }
-    }
-    public void R1()
-    {
-        if (superaquecida || Time.time < proximoTiro) return;
-
-        proximoTiro = Time.time + intervaloTiro;
-        GameObject novaBala = Instantiate(bala, Bico.position, Bico.rotation);
-
-        bala scriptBala = novaBala.GetComponent<bala>();
-        if (scriptBala != null)
-        {
-            scriptBala.donoDaBala = numeroPlayer;
-            scriptBala.qualArma = 1;
-        }
-
-        calorAtual += calorPorTiro;
-        if (calorAtual >= calorMaximo)
-        {
-            StartCoroutine(Cooldown());
-        }
-    }
-    public void L2()
-    {
-        if (superaquecida || Time.time < proximoTiro) return;
-
-        proximoTiro = Time.time + intervaloTiro;
-        GameObject novaBala = Instantiate(bala, Bico.position, Bico.rotation);
-
-        bala scriptBala = novaBala.GetComponent<bala>();
-        if (scriptBala != null)
-        {
-            scriptBala.donoDaBala = numeroPlayer;
-            scriptBala.qualArma = 1;
-        }
-
-        calorAtual += calorPorTiro;
-        if (calorAtual >= calorMaximo)
-        {
-            StartCoroutine(Cooldown());
-        }
-    }
-    public void R2()
-    {
-        if (superaquecida || Time.time < proximoTiro) return;
-
-        proximoTiro = Time.time + intervaloTiro;
-        GameObject novaBala = Instantiate(bala, Bico.position, Bico.rotation);
-
-        bala scriptBala = novaBala.GetComponent<bala>();
-        if (scriptBala != null)
-        {
-            scriptBala.donoDaBala = numeroPlayer;
-            scriptBala.qualArma = 1;
-        }
+        SpawnarDoArray(indice, tipoArma);
 
         calorAtual += calorPorTiro;
         if (calorAtual >= calorMaximo)
@@ -226,5 +112,31 @@ public class metralhadora : MonoBehaviour
         }
     }
 
+    private void SpawnarDoArray(int indice, int tipoArma)
+    {
+        GameObject prefabEscolhido = null;
 
+        if (bombas != null && indice >= 0 && indice < bombas.Length && bombas[indice] != null)
+        {
+            prefabEscolhido = bombas[indice];
+        }
+        else if (indice == 0)
+        {
+            prefabEscolhido = bala;
+        }
+        else if (indice == 1)
+        {
+            prefabEscolhido = prefabMissel != null ? prefabMissel : bala;
+        }
+
+        if (prefabEscolhido == null || Bico == null) return;
+
+        GameObject instanciado = Instantiate(prefabEscolhido, Bico.position, Bico.rotation);
+        bala scriptBala = instanciado.GetComponent<bala>();
+        if (scriptBala != null)
+        {
+            scriptBala.donoDaBala = numeroPlayer;
+            scriptBala.qualArma = tipoArma;
+        }
+    }
 }

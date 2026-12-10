@@ -629,6 +629,7 @@ MonoBehaviour:
   calorPorTiro: 8
   resfriamentoPorSegundo: 25
   tempoCooldown: 2.5
+  bombas: []
 --- !u!1 &619394800
 GameObject:
   m_ObjectHideFlags: 0
@@ -2239,6 +2240,15 @@ MonoBehaviour:
   calorPorTiro: 8
   resfriamentoPorSegundo: 25
   tempoCooldown: 2.5
+  bombas:
+  - {fileID: 6775833646957609966, guid: 7867415b72db90142831d7708398a647, type: 3}
+  - {fileID: 1126694618839435801, guid: bf9d3a88edae16c4d9b14b786d30af34, type: 3}
+  - {fileID: 6775833646957609966, guid: c03fdd1413ba22e48b589502bfc0231d, type: 3}
+  - {fileID: 6775833646957609966, guid: 5e18b9e0e93d47c48b67a2cf82c5c288, type: 3}
+  - {fileID: 6775833646957609966, guid: 7867415b72db90142831d7708398a647, type: 3}
+  - {fileID: 6775833646957609966, guid: c03fdd1413ba22e48b589502bfc0231d, type: 3}
+  - {fileID: 6775833646957609966, guid: 41332a8c603c0f14abd6dacf8c57225e, type: 3}
+  - {fileID: 6775833646957609966, guid: 5e18b9e0e93d47c48b67a2cf82c5c288, type: 3}
 --- !u!114 &2074059559
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2550,6 +2560,7 @@ MonoBehaviour:
   calorPorTiro: 8
   resfriamentoPorSegundo: 25
   tempoCooldown: 2.5
+  bombas: []
 --- !u!1 &2110650454
 GameObject:
   m_ObjectHideFlags: 0
