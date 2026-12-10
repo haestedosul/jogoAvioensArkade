@@ -55,8 +55,15 @@ public class ComportamentoAvieeiro : MonoBehaviour
         if ((other.CompareTag("bala") || other.CompareTag("obstaculo")) && (vivo))
         {
             vida--;
+            StartCoroutine(Piscar());
             //aldio.PlayOneShot(kbom);
             Debug.Log("CAPETA" + vida);
         }
+    }
+    IEnumerator Piscar()
+    {
+        spriteRenderer.color = Color.red; // ou new Color(1, 1, 1, 0.2f) pra piscar transparente
+        yield return new WaitForSeconds(0.1f);
+        spriteRenderer.color = Color.white;
     }
 }

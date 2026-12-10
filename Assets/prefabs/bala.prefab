@@ -85,7 +85,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 0.21698111, g: 0.13817194, b: 0.13817194, a: 1}
+  m_Color: {r: 0, g: 1, b: 0.07905316, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -152,8 +152,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b8c7a034a7b7040438e2e125450f2df9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::bala
-  velocidade: 6
+  Bomba: {fileID: 7028847841797355269, guid: 7dcd7d69e5588614fb4d989530b56551, type: 3}
   donoDaBala: 0
+  qualArma: 0
 --- !u!50 &6580964241050065797
 Rigidbody2D:
   serializedVersion: 5

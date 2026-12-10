@@ -37,7 +37,7 @@
                     "name": "Action3",
                     "type": "Button",
                     "id": "0ac0dc74-efdb-4986-983d-4c296b5de3aa",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false
@@ -46,7 +46,7 @@
                     "name": "Action4",
                     "type": "Button",
                     "id": "77ba71f3-b609-41e2-9a5c-3535af73692d",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false
@@ -64,7 +64,7 @@
                     "name": "R1",
                     "type": "Button",
                     "id": "93772ef6-6982-4de8-b1ed-1085e0e352bd",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false
@@ -82,7 +82,7 @@
                     "name": "R2",
                     "type": "Button",
                     "id": "25d04f1d-83ac-4cab-8f99-91070976fba7",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false

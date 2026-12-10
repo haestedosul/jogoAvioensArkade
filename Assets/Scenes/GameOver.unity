@@ -266,6 +266,7 @@ GameObject:
   m_Component:
   - component: {fileID: 255923693}
   - component: {fileID: 255923692}
+  - component: {fileID: 255923694}
   m_Layer: 0
   m_Name: renascer
   m_TagString: Untagged
@@ -300,6 +301,36 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &255923694
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 255923691}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 62899f850307741f2a39c98a8b639597, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.PlayerInput
+  m_Actions: {fileID: -944628639613478452, guid: 46f1f5ffef4b3e94ba0675b0281387c1, type: 3}
+  m_NotificationBehavior: 0
+  m_UIInputModule: {fileID: 0}
+  m_DeviceLostEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  m_DeviceRegainedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  m_ControlsChangedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  m_ActionEvents: []
+  m_NeverAutoSwitchControlSchemes: 0
+  m_DefaultControlScheme: 
+  m_DefaultActionMap: e2b8c0e6-a198-490d-bdc4-e7f3551e7fb7
+  m_SplitScreenIndex: -1
+  m_Camera: {fileID: 0}
 --- !u!1 &387292065
 GameObject:
   m_ObjectHideFlags: 0
@@ -404,7 +435,6 @@ GameObject:
   - component: {fileID: 1458516879}
   - component: {fileID: 1458516878}
   - component: {fileID: 1458516877}
-  - component: {fileID: 1458516880}
   m_Layer: 5
   m_Name: jogar
   m_TagString: Untagged
@@ -475,19 +505,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1458516878}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 255923692}
-        m_TargetAssemblyTypeName: renascer, Assembly-CSharp
-        m_MethodName: JOgarDnv
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!114 &1458516878
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -526,18 +544,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1458516875}
   m_CullTransparentMesh: 1
---- !u!114 &1458516880
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1458516875}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3cb33aed69d4b9644bbe2f7e314e70b0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::renascer
 --- !u!1 &1612954685
 GameObject:
   m_ObjectHideFlags: 0
